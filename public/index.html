@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everyday Store</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">everyday<span>.</span></a><nav><button id="ordersBtn" class="text-btn">My orders</button><button id="cartBtn" class="cart-btn">Cart <span id="cartCount">0</span></button><button id="accountBtn" class="text-btn">Login</button></nav></header>
+  <main>
+    <section class="hero"><div><p class="eyebrow">A LITTLE SHOP FOR EVERYDAY NEEDS</p><h1>Good finds.<br><span>Easy shopping.</span></h1><p>Useful products, simple prices and a smooth checkout.</p><a href="#products" class="primary-link">Explore products</a></div><div class="hero-art">🛍️</div></section>
+    <section class="section" id="products"><div class="section-head"><div><p class="eyebrow">OUR COLLECTION</p><h2>Shop the essentials</h2></div><span id="productMessage" class="muted"></span></div><div id="productGrid" class="product-grid"><p>Loading products...</p></div></section>
+    <section class="section hidden" id="ordersSection"><div class="section-head"><h2>Your orders</h2><button id="closeOrders" class="text-btn">Close</button></div><div id="ordersList"></div></section>
+  </main>
+  <footer>Everyday Store · A student full-stack project</footer>
+  <dialog id="accountDialog"><form method="dialog" class="dialog-head"><h2 id="accountTitle">Welcome back</h2><button class="close">×</button></form><div class="dialog-body"><div class="tabs"><button id="loginTab" class="active">Login</button><button id="registerTab">Create account</button></div><form id="accountForm"><input id="nameField" placeholder="Your name" class="hidden"><input id="emailField" type="email" placeholder="Email address" required><input id="passwordField" type="password" placeholder="Password (minimum 6 characters)" required><button class="primary-btn" type="submit" id="accountSubmit">Login</button></form><p id="accountMessage" class="notice"></p></div></dialog>
+  <dialog id="cartDialog"><div class="dialog-head"><h2>Your shopping bag</h2><button class="close" data-close="cartDialog">×</button></div><div class="dialog-body"><div id="cartItems"></div><div class="total-row"><strong>Total</strong><strong id="cartTotal">₹0</strong></div><button id="checkoutBtn" class="primary-btn">Place order</button><p id="cartMessage" class="notice"></p></div></dialog>
+  <script src="app.js"></script>
+</body></html>
